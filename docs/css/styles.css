@@ -534,27 +534,28 @@ main > section:not(.hero-section) {
 }
 
 #abp-1 {
-  --scene: url("../img/fase-1-escadaria.svg");
+  --scene: url("../img/fase-1-escadaria.png");
 }
 
 #abp-2 {
-  --scene: url("../img/fase-2-cemiterio.svg");
+  --scene: url("../img/fase-2-cemiterio.png");
 }
 
 #abp-3 {
-  --scene: url("../img/fase-3-torre.svg");
+  --scene: url("../img/fase-3-torre.png");
 }
 
 #abp-4 {
-  --scene: url("../img/fase-4-sala-do-boss.svg");
+  --scene: url("../img/fase-4-sala-do-boss.png");
 }
 
 .chapter-scene {
   display: block;
-  aspect-ratio: 4 / 1;
-  min-height: 7.5rem;
-  background: var(--scene) center 52% / cover no-repeat;
+  aspect-ratio: 3 / 1;
+  min-height: 9rem;
+  background: var(--scene) center 54% / cover no-repeat;
   border-bottom: 1px solid #6e3945;
+  image-rendering: pixelated;
 }
 
 .chapter-scene::after {
