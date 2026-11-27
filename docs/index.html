@@ -8,18 +8,11 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <title>João Victor Lopes Rosa | Desenvolvedor</title>
+    <!-- Fontes, animacoes e icones servidos pelo proprio repositorio -->
+    <link rel="stylesheet" href="assets/css/fonts.css" />
+    <link rel="stylesheet" href="assets/css/aos.css" />
     <link rel="stylesheet" href="css/styles.css" />
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-    <!-- DevIcon Fonts -->
-    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
-    <!-- AOS Animation Library -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
-    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
-    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script type="module" src="assets/ionicons/ionicons.esm.js"></script>
   </head>
   <body>
     <nav class="navbar" role="navigation" aria-label="Main Navigation">
@@ -57,13 +50,13 @@
           <h2>Desenvolvedor Full Stack</h2>
           <p class="typing-text">Desenvolvedor Full Stack</p>
           <div class="cta-buttons">
-            <a href="https://jv-l0pes-porfolio.vercel.app" class="btn primary-btn" target="_blank" rel="noopener noreferrer">
-              Ver portfólio pessoal <ion-icon name="open-outline"></ion-icon>
+            <a href="#projects" class="btn primary-btn">
+              Ver projetos <ion-icon name="arrow-down-outline"></ion-icon>
             </a>
           </div>
         </div>
         <div class="hero-image">
-          <img src="img/pfp.jpg" alt="João Victor Lopes" class="profile-img" onerror="this.src='https://via.placeholder.com/400x400?text=JV+Lopes'">
+          <img src="img/pfp.jpg" alt="João Victor Lopes" class="profile-img">
         </div>
       </section>
 
@@ -271,7 +264,6 @@
               <h3>Linux Unhatched</h3>
               <p>Cisco Networking Academy</p>
               <p>Comandos básicos de Linux para programação: navegação, manipulação de arquivos e diretórios.</p>
-              <a href="https://github.com/JV-L0pes/Certificados/blob/main/LinuxUnhatched.pdf" class="btn secondary-btn" target="_blank">Ver Certificado</a>
             </div>
           </div>
           <div class="certification-card" data-aos="fade-up" data-aos-delay="300">
@@ -279,7 +271,6 @@
               <h3>Git Cursa</h3>
               <p>Plataforma de Cursos Online</p>
               <p>Fundamentos de Git para trabalho em equipe e versionamento colaborativo.</p>
-              <a href="https://github.com/JV-L0pes/Certificados/blob/main/Git_Cursa.png" class="btn secondary-btn" target="_blank">Ver Certificado</a>
             </div>
           </div>
         </div>
@@ -314,32 +305,51 @@
           <div class="projects-grid">
             <div class="project-card" data-aos="fade-up" data-aos-delay="100">
               <div class="project-info">
+                <span class="project-semester">4DSM – 2º Sem. 2026</span>
+                <h3>Sistema Integrado de Controle de Acesso</h3>
+                <p class="project-meta">Parceiro: FATEC Jacareí · Função: Scrum Master e Desenvolvedor</p>
+                <p>Controle de acesso predial de baixo custo com QR Code rotativo e NFC: terminal ESP32 com display OLED, servo, LEDs e buzzer, app Flutter com leitura de QR, geofence e prova HCE, backend Node/TypeScript por REST e MQTT sobre PostgreSQL.</p>
+                <p class="project-contribution"><strong>Contribuição pessoal:</strong> Scrum Master do time, com backlog de 36 histórias, três sprints, Definition of Done, reviews e ADRs. No código: backend (autorização, QR assinado com expiração curta, geofence, outbox e worker MQTT), firmware do terminal em C++ e as telas Flutter de leitura, autorizações e administração. 76 commits, o maior volume do time, além do CI de backend, mobile e firmware.</p>
+                <div class="project-tags"><span class="project-tag">Node.js</span><span class="project-tag">TypeScript</span><span class="project-tag">Flutter</span><span class="project-tag">ESP32</span><span class="project-tag">MQTT</span><span class="project-tag">PostgreSQL</span></div>
+                <div class="project-links">
+                  <a href="https://abp4-demo-web.vercel.app" class="btn primary-btn" target="_blank" rel="noopener noreferrer">Demo</a>
+                  <a href="https://github.com/ErrorSquad-ABP/ABP4-Sistema-Controle-Acesso" class="btn secondary-btn" target="_blank" rel="noopener noreferrer">Repositório</a>
+                </div>
+              </div>
+            </div>
+            <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+              <div class="project-info">
+                <span class="project-semester">3DSM – 1º Sem. 2026</span>
                 <h3>Quantum CRM · Gestão de Leads</h3>
-                <p class="project-meta">ABP 2026-1 · 3º semestre · Parceiro: 1000 Valle Multimarcas</p>
+                <p class="project-meta">Parceiro: 1000 Valle Multimarcas · Função: Desenvolvedor principal</p>
                 <p>CRM completo para uma concessionária multimarcas: leads, clientes, veículos, negociações, equipes e lojas, com dashboard operacional e analítico. Monólito modular em camadas, autorização aplicada exclusivamente no backend e audit log como feature administrativa. Entregue em três sprints, no ar, com cliente real.</p>
+                <p class="project-contribution"><strong>Contribuição pessoal:</strong> arquitetura do monólito modular em camadas e a autorização aplicada só no backend; autenticação e RBAC, audit log como feature administrativa, gestão de usuários com múltiplos grupos, dashboards operacional e analítico, ambientes Docker e quality gate no CI. 301 dos 533 commits do repositório.</p>
                 <div class="project-tags"><span class="project-tag">NestJS</span><span class="project-tag">Next.js</span><span class="project-tag">TypeScript</span><span class="project-tag">Prisma</span><span class="project-tag">PostgreSQL</span><span class="project-tag">Docker</span></div>
                 <div class="project-links">
                   <a href="https://github.com/ErrorSquad-ABP/ABP3-Sistema-Gestao-Leads" class="btn primary-btn" target="_blank" rel="noopener noreferrer">Repositório</a>
                 </div>
               </div>
             </div>
-            <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="project-card" data-aos="fade-up" data-aos-delay="300">
               <div class="project-info">
+                <span class="project-semester">2DSM – 2º Sem. 2025</span>
                 <h3>Dados Limnológicos do INPE</h3>
-                <p class="project-meta">ABP 2025-2 · 2º semestre · Parceiro: INPE</p>
-                <p>Sistema web para consulta e visualização de dados limnológicos do INPE, que estavam dispersos e sem forma prática de leitura. Permite busca por tópico e seleção de parâmetros e período para geração de gráficos.</p>
-                <div class="project-tags"><span class="project-tag">TypeScript</span><span class="project-tag">React</span><span class="project-tag">Node.js</span><span class="project-tag">PostgreSQL</span></div>
+                <p class="project-meta">Parceiro: INPE · Função: Desenvolvedor principal</p>
+                <p>Sistema web para consulta e visualização de dados limnológicos do INPE, que estavam dispersos e sem forma prática de leitura. Reúne campanhas de Furnas e Balcar e as séries automáticas do SIMA em tabelas, gráficos e mapa.</p>
+                <p class="project-contribution"><strong>Contribuição pessoal:</strong> mapa interativo com polígonos e cálculo geoespacial no PostgreSQL (distância entre pontos, buffer e sobreposição de áreas), gráfico de séries temporais do SIMA, exportação em CSV e PNG, filtros avançados, tema claro/escuro, skeleton loading e responsividade. Também respondi pelo deploy e pelo CI. 235 dos 336 commits.</p>
+                <div class="project-tags"><span class="project-tag">React</span><span class="project-tag">TypeScript</span><span class="project-tag">Node.js</span><span class="project-tag">PostgreSQL</span><span class="project-tag">Leaflet</span><span class="project-tag">Docker</span></div>
                 <div class="project-links">
-                  <a href="https://abpdsm.vercel.app/" class="btn primary-btn" target="_blank" rel="noopener noreferrer">Ver Projeto</a>
-                  <a href="https://github.com/ErrorSquad-ABP/ABP2-BDLimnologico" class="btn secondary-btn" target="_blank" rel="noopener noreferrer">Código</a>
+                  <a href="https://github.com/ExceptionH4ndlers/ABP_2DSM" class="btn primary-btn" target="_blank" rel="noopener noreferrer">Repositório</a>
                 </div>
               </div>
             </div>
-            <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="project-card" data-aos="fade-up" data-aos-delay="400">
               <div class="project-info">
+                <span class="project-semester">1DSM – 1º Sem. 2025</span>
                 <h3>Gestão de Horários Acadêmicos</h3>
-                <p class="project-meta">ABP 2025-1 · 1º semestre · Parceiro: FATEC Jacareí · Função: Scrum Master e Desenvolvedor Frontend</p>
+                <p class="project-meta">Parceiro: FATEC Jacareí · Função: Scrum Master e Desenvolvedor Frontend</p>
                 <p>Plataforma para modernizar a divulgação e a consulta de grades horárias na FATEC Jacareí, substituindo um processo manual de publicação por uma ferramenta integrada.</p>
+                <p class="project-contribution"><strong>Contribuição pessoal:</strong> Scrum Master, com cerimônias, backlog e acompanhamento das sprints. No frontend: landing page do visitante, mapa interativo com modal, exportação em CSV e PDF, navegação da sidebar, formulários de troca de senha e usuário e responsividade.</p>
                 <div class="project-tags"><span class="project-tag">JavaScript</span><span class="project-tag">Node.js</span><span class="project-tag">HTML5</span><span class="project-tag">CSS3</span></div>
                 <div class="project-links">
                   <a href="https://github.com/ErrorSquad-ABP/Gerenciamento_Pedagogico-Documentacao" class="btn primary-btn" target="_blank" rel="noopener noreferrer">Documentação</a>
@@ -358,6 +368,7 @@
                 <h3>Plataforma interna corporativa</h3>
                 <p class="project-meta">AutoU · Dez 2025 até hoje</p>
                 <p>Plataforma interna usada no dia a dia por toda a empresa, cobrindo projetos, vendas, recrutamento, timesheet e desempenho. Ecossistema de serviços por domínio, cada um organizado em camadas, com autorização centralizada e cadência de deploy independente por serviço.</p>
+                <p class="project-contribution"><strong>Contribuição pessoal:</strong> principal desenvolvedor e responsável pela arquitetura do ecossistema, do requisito ao ar: modelagem, ADRs, migrations deploy-safe e quality gate no CI a cada pull request.</p>
                 <div class="project-tags"><span class="project-tag">React</span><span class="project-tag">TypeScript</span><span class="project-tag">FastAPI</span><span class="project-tag">NestJS</span><span class="project-tag">PostgreSQL</span></div>
                 <p class="project-note">Código fechado. O que dá para mostrar é a decisão de arquitetura e o que ela mudou.</p>
               </div>
@@ -367,10 +378,9 @@
                 <h3>AllTech Digital</h3>
                 <p class="project-meta">AllTechBR · 2025</p>
                 <p>Site institucional com captação de leads integrada a PostgreSQL e envio de e-mail via SendGrid, com proteção CSRF, rate limiting e validação de entrada.</p>
+                <p class="project-contribution"><strong>Contribuição pessoal:</strong> implementação full stack do site e do fluxo de captação de leads, incluindo a integração com PostgreSQL e SendGrid e as camadas de proteção da API.</p>
                 <div class="project-tags"><span class="project-tag">Next.js</span><span class="project-tag">TypeScript</span><span class="project-tag">PostgreSQL</span><span class="project-tag">SendGrid</span></div>
-                <div class="project-links">
-                  <a href="https://github.com/JV-L0pes/AllTech-Site" class="btn primary-btn" target="_blank" rel="noopener noreferrer">Repositório</a>
-                </div>
+                <p class="project-note">Código fechado, sob contrato com o cliente.</p>
               </div>
             </div>
           </div>
@@ -384,10 +394,10 @@
                 <h3>Portfólio pessoal</h3>
                 <p class="project-meta">Projeto pessoal · 2026</p>
                 <p>Site one-page com experiência, formação, projetos e contato. Design, tipografia e movimento feitos do zero.</p>
+                <p class="project-contribution"><strong>Contribuição pessoal:</strong> projeto autoral — concepção, design, implementação e publicação.</p>
                 <div class="project-tags"><span class="project-tag">Next.js</span><span class="project-tag">TypeScript</span><span class="project-tag">Tailwind</span></div>
                 <div class="project-links">
-                  <a href="https://jv-l0pes-porfolio.vercel.app" class="btn primary-btn" target="_blank" rel="noopener noreferrer">Site</a>
-                  <a href="https://github.com/JV-L0pes/JV-L0pes_Porfolio" class="btn secondary-btn" target="_blank" rel="noopener noreferrer">Repositório</a>
+                  <a href="https://github.com/JV-L0pes/JV-L0pes_Porfolio" class="btn primary-btn" target="_blank" rel="noopener noreferrer">Repositório</a>
                 </div>
               </div>
             </div>
@@ -395,6 +405,7 @@
               <div class="project-info">
                 <h3>Inbox Copilot</h3>
                 <p>Triagem automática de e-mail com LLM: classifica a mensagem e sugere resposta. O contrato com o modelo é estruturado por JSON Schema, então a saída é previsível em vez de texto solto.</p>
+                <p class="project-contribution"><strong>Contribuição pessoal:</strong> projeto autoral — API em FastAPI, definição do contrato de saída do modelo e interface de análise.</p>
                 <div class="project-tags"><span class="project-tag">FastAPI</span><span class="project-tag">Python</span><span class="project-tag">OpenAI</span><span class="project-tag">Next.js</span></div>
                 <div class="project-links">
                   <a href="https://github.com/JV-L0pes/Inbox-Copilot" class="btn primary-btn" target="_blank" rel="noopener noreferrer">Repositório</a>
@@ -405,39 +416,69 @@
               <div class="project-info">
                 <h3>sql-to-diagram</h3>
                 <p>Cola um script SQL, sai um diagrama entidade-relacionamento. Detecta tabelas, chaves primárias e estrangeiras em PostgreSQL, MySQL e SQL Server, sem precisar subir o banco.</p>
+                <p class="project-contribution"><strong>Contribuição pessoal:</strong> projeto autoral — parser de DDL para os três dialetos, geração do diagrama e interface web.</p>
                 <div class="project-tags"><span class="project-tag">Python</span><span class="project-tag">SQL</span></div>
                 <div class="project-links">
                   <a href="https://github.com/JV-L0pes/sql-to-diagram" class="btn primary-btn" target="_blank" rel="noopener noreferrer">Repositório</a>
                 </div>
               </div>
             </div>
-            <div class="project-card" data-aos="fade-up" data-aos-delay="300">
-              <div class="project-info">
-                <h3>Investment Management Platform</h3>
-                <p>Gestão de carteiras de investimento com API em Fastify e Prisma, e frontend em Next.js com React Query. Ambiente inteiro sobe por Docker Compose.</p>
-                <div class="project-tags"><span class="project-tag">Fastify</span><span class="project-tag">Prisma</span><span class="project-tag">Next.js</span><span class="project-tag">Docker</span></div>
-                <div class="project-links">
-                  <a href="https://github.com/JV-L0pes/Investment-Management-Platform" class="btn primary-btn" target="_blank" rel="noopener noreferrer">Repositório</a>
-                </div>
-              </div>
-            </div>
             <div class="project-card" data-aos="fade-up" data-aos-delay="400">
-              <div class="project-info">
-                <h3>PR Review Slack Relay</h3>
-                <p>Microserviço que leva review de pull request do GitHub para o canal do Slack onde a conversa já acontece, por webhook consolidado.</p>
-                <div class="project-tags"><span class="project-tag">Node.js</span><span class="project-tag">Slack API</span><span class="project-tag">Webhooks</span></div>
-                <div class="project-links">
-                  <a href="https://github.com/JV-L0pes/pr-review-slack-relay" class="btn primary-btn" target="_blank" rel="noopener noreferrer">Repositório</a>
-                </div>
-              </div>
-            </div>
-            <div class="project-card" data-aos="fade-up" data-aos-delay="500">
               <div class="project-info">
                 <h3>Burndown Chart</h3>
                 <p>Dashboard de burndown integrado ao Trello, com velocidade de equipe e indicadores de sprint, feito para acompanhar as entregas da ABP.</p>
+                <p class="project-contribution"><strong>Contribuição pessoal:</strong> projeto autoral — integração com a API do Trello e cálculo dos indicadores de sprint.</p>
                 <div class="project-tags"><span class="project-tag">JavaScript</span><span class="project-tag">Trello API</span></div>
                 <div class="project-links">
                   <a href="https://github.com/JV-L0pes/burndown-chart" class="btn primary-btn" target="_blank" rel="noopener noreferrer">Repositório</a>
+                </div>
+              </div>
+            </div>
+            <div class="project-card" data-aos="fade-up" data-aos-delay="600">
+              <div class="project-info">
+                <h3>Sprintline</h3>
+                <p class="project-meta">Projeto pessoal · 2026</p>
+                <p>Tracking ágil com kanban, sprints no Scrum Guide 2020 e métricas calculadas a partir de um event log: burndown, burnup, velocity, CFD e cycle/lead time com percentis. Monólito modular em FastAPI com contextos delimitados e SPA React em FSD, com integração real a Jira e Trello.</p>
+                <p class="project-contribution"><strong>Contribuição pessoal:</strong> projeto autoral — domínio e catálogo de regras, event log, motor de métricas, API, frontend e integrações.</p>
+                <div class="project-tags"><span class="project-tag">FastAPI</span><span class="project-tag">Python</span><span class="project-tag">React</span><span class="project-tag">TypeScript</span><span class="project-tag">PostgreSQL</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/JV-L0pes/sprintline" class="btn primary-btn" target="_blank" rel="noopener noreferrer">Repositório</a>
+                </div>
+              </div>
+            </div>
+            <div class="project-card" data-aos="fade-up" data-aos-delay="700">
+              <div class="project-info">
+                <h3>Basis</h3>
+                <p class="project-meta">Projeto pessoal · 2026</p>
+                <p>Plataforma de gestão de investimentos para o mercado brasileiro: clientes, carteiras, extrato, posições, performance, risco e dados de mercado em um monólito modular com frontend próprio. Reescreve um case antigo com matemática financeira de verdade (TWR, XIRR, rebalanceamento) e 519 testes.</p>
+                <p class="project-contribution"><strong>Contribuição pessoal:</strong> projeto autoral — domínio e contextos delimitados, API, SPA React, dados de mercado e suíte de testes.</p>
+                <div class="project-tags"><span class="project-tag">FastAPI</span><span class="project-tag">Python</span><span class="project-tag">React</span><span class="project-tag">TypeScript</span><span class="project-tag">PostgreSQL</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/JV-L0pes/basis" class="btn primary-btn" target="_blank" rel="noopener noreferrer">Repositório</a>
+                </div>
+              </div>
+            </div>
+            <div class="project-card" data-aos="fade-up" data-aos-delay="800">
+              <div class="project-info">
+                <h3>Tanque em Dia</h3>
+                <p class="project-meta">Projeto pessoal · 2026</p>
+                <p>Aplicativo Flutter para registrar abastecimentos e acompanhar consumo, gasto e custo por quilômetro, com catálogo FIPE para identificar o veículo e armazenamento local no aparelho.</p>
+                <p class="project-contribution"><strong>Contribuição pessoal:</strong> projeto autoral — app Flutter, cálculo dos indicadores, integração com a tabela FIPE e persistência local.</p>
+                <div class="project-tags"><span class="project-tag">Flutter</span><span class="project-tag">Dart</span><span class="project-tag">FIPE API</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/JV-L0pes/tanque-em-dia" class="btn primary-btn" target="_blank" rel="noopener noreferrer">Repositório</a>
+                </div>
+              </div>
+            </div>
+            <div class="project-card" data-aos="fade-up" data-aos-delay="900">
+              <div class="project-info">
+                <h3>CRUD de pessoas com TDD</h3>
+                <p class="project-meta">Projeto pessoal · 2026</p>
+                <p>CRUD de pessoas com validação de CPF e idade calculada a partir da data de nascimento, nunca armazenada. Feito com TDD, lint e formatação no CI e imagem Docker multi-stage rodando sem root.</p>
+                <p class="project-contribution"><strong>Contribuição pessoal:</strong> projeto autoral — regras de CPF e idade, testes unitários e de integração, pipeline de CI e container.</p>
+                <div class="project-tags"><span class="project-tag">Node.js</span><span class="project-tag">Express</span><span class="project-tag">TDD</span><span class="project-tag">Docker</span><span class="project-tag">GitHub Actions</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/JV-L0pes/crud-cpf-tdd" class="btn primary-btn" target="_blank" rel="noopener noreferrer">Repositório</a>
                 </div>
               </div>
             </div>
@@ -451,14 +492,6 @@
         </div>
         <div class="contact-content">
           <div class="contact-info" data-aos="fade-right">
-            <div class="contact-item">
-              <ion-icon name="globe-outline"></ion-icon>
-              <a href="https://jv-l0pes-porfolio.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Portfólio pessoal">Portfólio pessoal</a>
-            </div>
-            <div class="contact-item">
-              <ion-icon name="mail-outline"></ion-icon>
-              <a href="mailto:joao.v.lopes.rosa@gmail.com" aria-label="Enviar e-mail">E-mail</a>
-            </div>
             <div class="contact-item">
               <ion-icon name="logo-linkedin"></ion-icon>
               <a href="https://www.linkedin.com/in/jv-l0pes" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
@@ -478,15 +511,9 @@
       </div>
     </footer>
 
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-      AOS.init({
-        duration: 1000,
-        once: true
-      });
-    </script>
+    <script src="assets/js/aos.js"></script>
+    <script src="assets/js/gsap.min.js"></script>
     <script src="js/main.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
   </body>
 </html>
 
