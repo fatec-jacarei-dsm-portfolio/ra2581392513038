@@ -43,9 +43,11 @@ docs/
 ├── index-en.html       # versão em inglês
 ├── css/styles.css
 ├── js/scene.js         # controle das animações da abertura
-├── img/                # foto, brasão e ilustração em pixel art
+├── img/                # foto, brasão, castelo e um cenário por capítulo
 └── assets/             # fontes e ícones servidos localmente
 ```
+
+Cada ABP tem seu próprio cenário em pixel art: a escadaria, o cemitério alagado, a torre do relógio e a sala do boss.
 
 Fontes, ícones e ilustrações são servidos a partir de `docs/`. A navegação e o conteúdo funcionam mesmo com JavaScript desativado.
 

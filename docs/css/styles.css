@@ -461,7 +461,6 @@ main > section:not(.hero-section) {
   border: 3px double #996b61;
   background:
     radial-gradient(ellipse at 50% 35%, #100d1600 18%, #100d16 78%),
-    url("../img/castle-tracery.svg") center 68% / 12rem auto no-repeat,
     var(--stone);
 }
 
@@ -516,13 +515,53 @@ main > section:not(.hero-section) {
 
 .academic-projects .project-card {
   position: relative;
-  padding-top: clamp(1.25rem, 3.4vw, 2.25rem);
+  flex-direction: column;
+  padding: 0;
   border: 4px double #916853;
   background:
     radial-gradient(ellipse at 50% 0%, #61304366, transparent 70%),
     linear-gradient(180deg, var(--velvet), transparent 68%),
     var(--stone);
   box-shadow: inset 0 0 0 4px #100b12, inset 0 0 0 5px #6e394559;
+}
+
+.academic-projects .project-info {
+  padding: clamp(1rem, 3.2vw, 2rem);
+}
+
+.academic-projects .projects-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+#abp-1 {
+  --scene: url("../img/fase-1-escadaria.svg");
+}
+
+#abp-2 {
+  --scene: url("../img/fase-2-cemiterio.svg");
+}
+
+#abp-3 {
+  --scene: url("../img/fase-3-torre.svg");
+}
+
+#abp-4 {
+  --scene: url("../img/fase-4-sala-do-boss.svg");
+}
+
+.chapter-scene {
+  display: block;
+  aspect-ratio: 4 / 1;
+  min-height: 7.5rem;
+  background: var(--scene) center 52% / cover no-repeat;
+  border-bottom: 1px solid #6e3945;
+}
+
+.chapter-scene::after {
+  display: block;
+  height: 100%;
+  background: linear-gradient(180deg, transparent 55%, #0e0912e6 100%);
+  content: "";
 }
 
 .academic-projects .project-card::before,
@@ -729,16 +768,6 @@ main > section:not(.hero-section) {
   content: "";
 }
 
-@media (min-width: 91rem) {
-  main {
-    --wall-inset: max(1rem, calc((100% - var(--content)) / 2 - 11rem));
-    background-image: url("../img/castle-tracery.svg"), url("../img/castle-tracery.svg");
-    background-repeat: repeat-y;
-    background-position: left var(--wall-inset) top 46rem, right var(--wall-inset) top 46rem;
-    background-size: min(10rem, calc((100% - var(--content)) / 2 - 1.75rem)) auto;
-  }
-}
-
 @media (min-width: 42rem) {
   .hero-section {
     min-height: clamp(29rem, 48vw, 43rem);
@@ -835,18 +864,6 @@ main > section:not(.hero-section) {
 
   .hero-content {
     padding-inline-start: clamp(1.35rem, 2.2vw, 2.65rem);
-  }
-}
-
-@media (min-width: 102rem) {
-  .hero-section::after {
-    position: absolute;
-    z-index: -1;
-    inset: 0 auto 0 0;
-    width: calc((100% - 94rem) / 2);
-    background: url("../img/castle-tracery.svg") center / min(10rem, 100%) auto no-repeat;
-    opacity: 0.46;
-    content: "";
   }
 }
 

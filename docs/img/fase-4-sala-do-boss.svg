@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="air" x2="0" y2="1">
+      <stop stop-color="#120409"/>
+      <stop offset=".48" stop-color="#2f0c17"/>
+      <stop offset="1" stop-color="#080205"/>
+    </linearGradient>
+    <radialGradient id="ember">
+      <stop stop-color="#ff8a55" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#ff8a55" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="leak">
+      <stop stop-color="#ff6f6f" stop-opacity=".34"/>
+      <stop offset=".6" stop-color="#c23c52" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#ff6f6f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gate" x2="0" y2="1">
+      <stop stop-color="#631c2e"/>
+      <stop offset=".55" stop-color="#3a0f1d"/>
+      <stop offset="1" stop-color="#160410"/>
+    </linearGradient>
+    <radialGradient id="vignette">
+      <stop stop-color="#080205" stop-opacity="0"/>
+      <stop offset=".68" stop-color="#080205" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#080205" stop-opacity=".88"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="640" height="160" fill="url(#air)"/>
+  <path fill="#1d0710" d="M0 0h58v160H0zm582 0h58v160h-58z"/>
+  <path fill="#3f111f" d="M8 0h6v160H8zm20 0h4v160h-4zm16 0h6v160h-6zm576 0h6v160h-6zm20 0h4v160h-4zm16 0h6v160h-6z"/>
+  <path fill="#611c2c" d="M8 26h6v16H8zm36 34h6v18h-6zM8 104h6v16H8zm618-78h6v16h-6zm-36 34h6v18h-6zm36 44h6v16h-6z"/>
+  <rect y="132" width="640" height="28" fill="#0a0306"/>
+
+  <ellipse cx="320" cy="52" rx="128" ry="52" fill="url(#leak)"/>
+
+  <path fill="#150510" d="M238 132V60h5V42h9V30h12v-8h16v-5h40v5h16v8h12v12h9v18h5v72z"/>
+  <path fill="url(#gate)" d="M250 132V64h4V47h8v-10h10v-7h14v-4h68v4h14v7h10v10h8v17h4v68z"/>
+  <path fill="none" stroke="#8d3c53" stroke-width="2" d="M253 132V65h4V48h8v-10h10v-7h14v-4h66v4h14v7h10v10h8v17h4v67z"/>
+  <path fill="#2a0a15" d="M266 132V72h3V56h7v-9h9v-6h11v-3h48v3h11v6h9v9h7v16h3v66z"/>
+  <g fill="#7b2739" opacity=".5">
+    <path d="M296 45h4v87h-4zm22 0h4v87h-4zm22 0h4v87h-4z"/>
+  </g>
+  <path fill="#a8814d" d="M264 68h112v6H264zm0 27h112v6H264z"/>
+  <path fill="#dcb87f" d="M264 68h112v2H264zm0 27h112v2H264z"/>
+  <path fill="#7b2739" d="M264 74h112v3H264zm0 27h112v3H264z"/>
+  <path fill="#0f0409" d="M298 100h44v5h-44z"/>
+  <path fill="#c6a174" d="M304 96h32v20h-32z"/>
+  <path fill="#120409" d="M309 101h22v10h-22z"/>
+  <path fill="#ffb07a" d="M317 104h6v4h-6z"/>
+  <path fill="#8d3c53" opacity=".6" d="M320 12h2v120h-2z"/>
+
+  <path fill="#0d0408" d="M196 132v-14h-7v-10h-8V95h-7V80h-7v52z"/>
+  <path fill="#2c0b15" d="M196 132v-11h-6v-10h-6V99h-6V82h-5v50z"/>
+  <circle cx="170" cy="82" r="30" fill="url(#ember)"/>
+  <path fill="#611c2c" d="M162 88h18v6h-18zm4 6h10v14h-10z"/>
+  <path fill="#ffc78a" d="M166 80h11v8h-11z"/>
+  <path fill="#ff7a3c" d="M168 70h8v10h-8z"/>
+  <path fill="#ffe6b8" d="M170 74h4v6h-4z"/>
+
+  <path fill="#0d0408" d="M444 132v-14h7v-10h8V95h7V80h7v52z"/>
+  <path fill="#2c0b15" d="M444 132v-11h6v-10h6V99h6V82h5v50z"/>
+  <circle cx="470" cy="82" r="30" fill="url(#ember)"/>
+  <path fill="#611c2c" d="M460 88h18v6h-18zm4 6h10v14h-10z"/>
+  <path fill="#ffc78a" d="M463 80h11v8h-11z"/>
+  <path fill="#ff7a3c" d="M465 70h8v10h-8z"/>
+  <path fill="#ffe6b8" d="M467 74h4v6h-4z"/>
+
+  <path fill="#120409" d="M198 138h244v-6H198z"/>
+  <path fill="#2c0b15" d="M218 132h204v-5H218z"/>
+  <path fill="#3a1020" d="M240 127h160v-5H240z"/>
+
+  <path fill="#0b0307" d="M286 122h68v-30h-68z"/>
+  <path fill="#0b0307" d="M294 92h52v-6h-52z"/>
+  <path fill="#0b0307" d="M302 86h36v-6h-36z"/>
+  <path fill="#0b0307" d="M309 80h22v-6h-22z"/>
+  <path fill="#0b0307" d="M315 74h10v-5h-10z"/>
+  <path fill="#932d44" d="M286 92h4v30h-4z"/>
+  <path fill="#a8814d" d="M286 92h68v3h-68zm8-6h52v3h-52zm8-6h36v3h-36zm7-6h22v3h-22z"/>
+  <path fill="#7b2739" d="M278 110h9v14h-9zm76 0h9v14h-9z"/>
+  <path fill="#c6a174" d="M278 110h9v2h-9zm76 0h9v2h-9z"/>
+
+  <path fill="#4a1220" d="M0 146h640v14H0z"/>
+  <path fill="#611c2c" d="M0 146h640v2H0z"/>
+  <rect width="640" height="160" fill="url(#vignette)"/>
+</svg>
