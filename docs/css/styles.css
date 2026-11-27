@@ -253,32 +253,40 @@ a {
 }
 
 .hero-content h1 {
-  margin-block: 0.58rem 0.35rem;
+  margin-block: 0.68rem 0.75rem;
   font-size: clamp(2.2rem, 8vw, 6.25rem);
   font-weight: 800;
-  line-height: 0.99;
-  letter-spacing: -0.055em;
+  line-height: 0.94;
+  letter-spacing: -0.046em;
   text-shadow: 2px 3px #4d253e, 0 0.1em 0.55em #100e18;
 }
 
+.hero-surname {
+  display: block;
+  margin-top: 0.08em;
+  color: #eac9be;
+  font-size: 0.84em;
+  letter-spacing: -0.032em;
+}
+
 .hero-role {
-  color: #e4b6ae;
-  font-family: var(--heading);
-  font-size: clamp(1rem, 2.7vw, 1.5rem);
+  color: #f0dcd1;
+  font-size: clamp(0.95rem, 1.8vw, 1.3rem);
   font-weight: 600;
+  letter-spacing: 0.025em;
 }
 
 .hero-course {
   max-width: 24rem;
   margin-block: 1.4rem 1.6rem;
   color: var(--ivory);
-  font-size: 0.9rem;
+  font-size: clamp(0.9rem, 1.3vw, 1rem);
   line-height: 1.5;
 }
 
 .hero-course span {
   color: var(--muted);
-  font-size: 0.81rem;
+  font-size: 0.88em;
 }
 
 .btn {
@@ -354,11 +362,18 @@ a {
   background: #332033;
 }
 
+main {
+  background: #0b080f;
+}
+
 main > section:not(.hero-section) {
+  --stone: #181119;
+  --line: #51323f;
+  --velvet: #2c121f;
   width: min(var(--content), 100% - 2 * var(--gutter));
   margin-inline: auto;
   padding-block: clamp(2.75rem, 7vw, 5.5rem);
-  border-bottom: 1px solid #392d41;
+  border-bottom: 1px solid var(--line);
 }
 
 .section-header {
@@ -370,14 +385,30 @@ main > section:not(.hero-section) {
 
 .section-header h2 {
   flex: 0 1 auto;
+  color: #f4e5d7;
   font-size: clamp(1.55rem, 4vw, 2.9rem);
   letter-spacing: -0.025em;
+  text-shadow: 2px 2px #481a2e;
 }
 
 .underline {
+  position: relative;
   flex: 1;
-  height: 1px;
-  background: linear-gradient(90deg, var(--garnet), #423248);
+  min-width: 1rem;
+  height: 5px;
+  border-block: 1px solid transparent;
+  border-image: linear-gradient(90deg, #b68b6d, #663246 52%, transparent) 1;
+}
+
+.underline::before {
+  position: absolute;
+  inset: 50% auto auto 0;
+  width: 0.45rem;
+  aspect-ratio: 1;
+  border: 1px solid #b68b6d;
+  background: #6e273c;
+  content: "";
+  transform: translateY(-50%) rotate(45deg);
 }
 
 .category-title {
@@ -426,14 +457,19 @@ main > section:not(.hero-section) {
   justify-items: center;
   gap: 0.65rem;
   margin: 0;
-  padding: 1.15rem;
-  border: 3px double #80616a;
-  background: radial-gradient(ellipse at 50% 8%, #3d1c32, var(--stone) 65%);
+  padding: 1.6rem 1.15rem 1.15rem;
+  border: 3px double #996b61;
+  background:
+    radial-gradient(ellipse at 50% 35%, #100d1600 18%, #100d16 78%),
+    url("../img/castle-tracery.svg") center 68% / 12rem auto no-repeat,
+    var(--stone);
 }
 
 .portrait img {
-  border: 1px solid var(--bronze);
-  padding: 3px;
+  padding: 0.3rem;
+  border: 3px double var(--bronze);
+  border-radius: 50% 50% 3px 3px / 40% 40% 3px 3px;
+  background: #100b12;
   object-fit: cover;
   object-position: 50% 38%;
 }
@@ -475,25 +511,27 @@ main > section:not(.hero-section) {
   min-width: 0;
   padding: clamp(1rem, 3.2vw, 2rem);
   border: 1px solid var(--line);
-  background: var(--stone);
+  background: linear-gradient(180deg, #231621, var(--stone) 5.75rem);
 }
 
 .academic-projects .project-card {
   position: relative;
   padding-top: clamp(1.25rem, 3.4vw, 2.25rem);
-  border: 3px double #88705f;
+  border: 4px double #916853;
   background:
-    linear-gradient(135deg, #302033, transparent 48%),
+    radial-gradient(ellipse at 50% 0%, #61304366, transparent 70%),
+    linear-gradient(180deg, var(--velvet), transparent 68%),
     var(--stone);
+  box-shadow: inset 0 0 0 4px #100b12, inset 0 0 0 5px #6e394559;
 }
 
 .academic-projects .project-card::before,
 .academic-projects .project-card::after {
   position: absolute;
-  width: 1rem;
-  height: 1rem;
-  background: var(--bronze);
-  clip-path: polygon(0 0, 100% 0, 100% 13%, 49% 13%, 49% 32%, 32% 32%, 32% 49%, 13% 49%, 13% 100%, 0 100%);
+  width: 1.25rem;
+  aspect-ratio: 1;
+  background: #c69a73;
+  clip-path: polygon(0 0, 100% 0, 100% 10%, 60% 10%, 60% 20%, 40% 20%, 40% 30%, 50% 30%, 50% 50%, 30% 50%, 30% 40%, 20% 40%, 20% 60%, 10% 60%, 10% 100%, 0 100%);
   pointer-events: none;
   content: "";
 }
@@ -511,7 +549,7 @@ main > section:not(.hero-section) {
 
 .academic-projects .project-card:target {
   border-color: #ffd4a0;
-  box-shadow: 0 0 0 3px var(--wine);
+  box-shadow: inset 0 0 0 4px #100b12, 0 0 0 3px var(--wine);
 }
 
 .project-card {
@@ -526,10 +564,23 @@ main > section:not(.hero-section) {
 }
 
 .project-semester {
+  display: inline-flex;
   align-self: start;
+  align-items: center;
+  gap: 0.4rem;
   margin-bottom: 0.65rem;
-  border-bottom: 1px solid #8b5a62;
-  padding-bottom: 0.32rem;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid #864c5f;
+  background: #1b101b;
+}
+
+.project-semester::before {
+  flex: none;
+  width: 1.25rem;
+  height: 0.55rem;
+  background: #d18b98;
+  mask: url("../img/bat.svg") center / contain no-repeat;
+  content: "";
 }
 
 .project-info h3,
@@ -561,8 +612,8 @@ main > section:not(.hero-section) {
 .project-info .project-contribution {
   margin-block: 0.9rem;
   padding: 0.75rem 0.9rem;
-  border-inline-start: 2px solid #ba657c;
-  background: #281a2b;
+  border-inline-start: 2px solid #c97687;
+  background: #28151f;
   color: var(--ivory);
   font-size: 0.92rem;
 }
@@ -660,10 +711,32 @@ main > section:not(.hero-section) {
 }
 
 .footer {
-  padding: 1.5rem var(--gutter);
+  padding: 2rem var(--gutter);
+  border-top: 1px solid #51323f;
+  background: #100b13;
   color: var(--muted);
   text-align: center;
   font-size: 0.77rem;
+}
+
+.footer::before {
+  display: block;
+  width: 2.8rem;
+  height: 1rem;
+  margin: 0 auto 0.75rem;
+  background: #b0787b;
+  mask: url("../img/bat.svg") center / contain no-repeat;
+  content: "";
+}
+
+@media (min-width: 91rem) {
+  main {
+    --wall-inset: max(1rem, calc((100% - var(--content)) / 2 - 11rem));
+    background-image: url("../img/castle-tracery.svg"), url("../img/castle-tracery.svg");
+    background-repeat: repeat-y;
+    background-position: left var(--wall-inset) top 46rem, right var(--wall-inset) top 46rem;
+    background-size: min(10rem, calc((100% - var(--content)) / 2 - 1.75rem)) auto;
+  }
 }
 
 @media (min-width: 42rem) {
@@ -701,7 +774,7 @@ main > section:not(.hero-section) {
   }
 
   .hero-content h1 {
-    font-size: clamp(3.1rem, 7.5vw, 6.25rem);
+    font-size: clamp(3.1rem, 6.4vw, 7.25rem);
   }
 
   .chapter-nav ol {
@@ -750,6 +823,30 @@ main > section:not(.hero-section) {
   .experience-content,
   .certifications-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 80rem) {
+  .nav-content,
+  .hero-content,
+  .chapter-nav ol {
+    --content: 94rem;
+  }
+
+  .hero-content {
+    padding-inline-start: clamp(1.35rem, 2.2vw, 2.65rem);
+  }
+}
+
+@media (min-width: 102rem) {
+  .hero-section::after {
+    position: absolute;
+    z-index: -1;
+    inset: 0 auto 0 0;
+    width: calc((100% - 94rem) / 2);
+    background: url("../img/castle-tracery.svg") center / min(10rem, 100%) auto no-repeat;
+    opacity: 0.46;
+    content: "";
   }
 }
 

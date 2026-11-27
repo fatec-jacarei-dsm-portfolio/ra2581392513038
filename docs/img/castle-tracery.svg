@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 146 296" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="stone" x2="0" y2="1">
+      <stop stop-color="#211727"/>
+      <stop offset="1" stop-color="#100d16"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#3b1428"/>
+      <stop offset=".65" stop-color="#251327"/>
+      <stop offset="1" stop-color="#181220"/>
+    </linearGradient>
+    <pattern id="masonry" width="43" height="25" patternUnits="userSpaceOnUse">
+      <path fill="#2d2334" d="M0 0h43v1H0zm0 13h43v1H0zM12 1h1v12h-1zm21 13h1v11h-1z"/>
+    </pattern>
+    <path id="arch" d="M17 224V91h3V76h5V65h7V52h8V41h9V30h9V20h8v-9h7V3h1v8h7v9h8v10h9v11h9v11h8v13h7v11h5v15h3v133Z"/>
+  </defs>
+  <path fill="none" stroke="#291d30" d="M9 0v296M137 0v296"/>
+  <path fill="url(#masonry)" opacity=".46" d="M10 0h126v296H10z"/>
+  <use href="#arch" fill="url(#stone)" stroke="#4c3542"/>
+  <use href="#arch" fill="#0c0911" transform="translate(7.3 14.5) scale(.9 .91)"/>
+  <use href="#arch" fill="url(#glass)" stroke="#6a394a" transform="translate(13.2 23) scale(.82 .85)"/>
+
+  <path fill="#492238" d="M70 56h7v8h8v7h8v10h7v9h7v16h5v23h-5v16h-7v9h-7v10h-8v7h-8v8h-7v-8h-8v-7h-8v-10h-7v-9h-7v-16h-5v-23h5V90h7v-9h7V71h8v-7h8z"/>
+  <path fill="#6d384b" d="M72 76h3v14h9v8h9v10h9v18h-9v10h-9v8h-9v14h-3v-14h-9v-8h-9v-10h-9v-18h9V98h9v-8h9zm0 31h-8v8h-9v5h9v8h8v10h3v-10h8v-8h9v-5h-9v-8h-8V97h-3z"/>
+  <path fill="#1c1424" d="M72 28h3v186h-3zM34 115h79v4H34zm18-37h3v25h-3zm40 0h3v25h-3zm-40 55h3v29h-3zm40 0h3v29h-3zM42 182h63v2H42zM50 198h47v2H50z"/>
+  <path fill="#503044" d="M17 224h113v4H17zM12 229h123v3H12z"/>
+  <path fill="#241b2b" d="M9 233h128v5H9zM17 258h113v3H17z"/>
+  <path fill="#4e2a40" d="M71 244h5v3h3v5h-3v3h-5v-3h-3v-5h3z"/>
+  <path fill="#2d2233" d="M3 281h140v1H3zm9 5h122v1H12z"/>
+</svg>
