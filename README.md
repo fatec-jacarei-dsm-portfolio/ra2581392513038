@@ -42,12 +42,16 @@ docs/
 ├── index.html          # versão em português
 ├── index-en.html       # versão em inglês
 ├── css/styles.css
-├── js/main.js
-├── img/pfp.jpg
-└── assets/             # fontes, ícones e bibliotecas servidos localmente
+├── js/scene.js         # controle das animações da abertura
+├── img/                # foto, brasão, castelo e um cenário por capítulo
+└── assets/             # fontes e ícones servidos localmente
 ```
 
-O site não carrega nenhum recurso de terceiros em tempo de execução: Poppins, AOS, GSAP e Ionicons estão versionados em `docs/assets/`. Os únicos links externos são os de repositórios, certificados e perfis profissionais.
+Cada ABP tem seu próprio cenário em pixel art: a escadaria, o cemitério alagado, a torre do relógio e a sala do boss.
+
+Fontes, ícones e ilustrações são servidos a partir de `docs/`. A navegação e o conteúdo funcionam mesmo com JavaScript desativado.
+
+A direção visual tem como referências as [capturas oficiais de Symphony of the Night](https://www.konami.com/games/castlevania/eu/en/page/history_1997_ps), a [entrada do castelo](https://www.fantasyanime.com/valhalla/castlevaniasotn/castlevsotn_shots02.htm), a [Capela Real](https://www.fantasyanime.com/valhalla/castlevaniasotn/castlevsotn_shots07.htm) e a [galeria oficial de Lords of Shadow](https://www.konami.com/mg/archive/other/castlevania/jp/official/screenshots/index.html). O cenário, os morcegos e o brasão são ilustrações originais.
 
 ---
 

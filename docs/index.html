@@ -3,99 +3,105 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#1a1a1a" />
+    <meta name="theme-color" content="#100e18" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <title>João Victor Lopes Rosa | Desenvolvedor</title>
-    <!-- Fontes, animacoes e icones servidos pelo proprio repositorio -->
     <link rel="stylesheet" href="assets/css/fonts.css" />
-    <link rel="stylesheet" href="assets/css/aos.css" />
     <link rel="stylesheet" href="css/styles.css" />
+    <link rel="icon" href="img/crest.svg" type="image/svg+xml" />
     <script type="module" src="assets/ionicons/ionicons.esm.js"></script>
+    <script defer src="js/scene.js"></script>
   </head>
   <body>
-    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+    <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
+    <nav class="navbar" aria-label="Navegação principal">
       <div class="nav-content">
-        <div class="logo">
-          <a href="#home">JV<span>Lopes</span></a>
-        </div>
-        <ul class="nav-links" role="menubar">
-          <li role="none"><a href="#home" role="menuitem">Home</a></li>
-          <li role="none"><a href="#about" role="menuitem">Sobre</a></li>
-          <li role="none"><a href="#experience" role="menuitem">Experiência</a></li>
-          <li role="none"><a href="#skills" role="menuitem">Habilidades</a></li>
-          <li role="none"><a href="#certifications" role="menuitem">Certificações</a></li>
-          <li role="none"><a href="#education" role="menuitem">Formação</a></li>
-          <li role="none"><a href="#projects" role="menuitem">Projetos</a></li>
-          <li role="none"><a href="#contact" role="menuitem">Contato</a></li>
-          <li class="language-dropdown" role="none">
-            <a href="#" class="language-btn" role="menuitem"><ion-icon name="globe-outline"></ion-icon></a>
-            <ul class="language-menu">
-              <li><a href="index.html">🇧🇷 Português</a></li>
-              <li><a href="index-en.html">🇺🇸 English</a></li>
-            </ul>
-          </li>
+        <a class="logo" href="#home"><img src="img/crest.svg" alt="" width="26" height="30" /> JV Lopes</a>
+        <ul class="nav-links">
+          <li><a href="#projects">Projetos</a></li>
+          <li><a href="#about">Sobre</a></li>
+          <li><a href="#experience">Experiência</a></li>
+          <li><a href="#skills">Habilidades</a></li>
+          <li><a href="#certifications">Certificações</a></li>
+          <li><a href="#education">Formação</a></li>
+          <li><a href="#contact">Contato</a></li>
         </ul>
-        <div class="menu-btn">
-          <ion-icon name="menu-outline"></ion-icon>
-        </div>
+        <a class="language-btn" href="index-en.html" hreflang="en" lang="en" aria-label="English">EN</a>
       </div>
     </nav>
 
-    <main>
+    <main id="main-content" tabindex="-1">
       <section id="home" class="hero-section">
-        <div class="hero-content" data-aos="fade-right">
-          <h1>Olá, eu sou <span class="highlight">João Victor</span></h1>
-          <h2>Desenvolvedor Full Stack</h2>
-          <p class="typing-text">Desenvolvedor Full Stack</p>
-          <div class="cta-buttons">
-            <a href="#projects" class="btn primary-btn">
-              Ver projetos <ion-icon name="arrow-down-outline"></ion-icon>
-            </a>
-          </div>
+        <div class="hero-scene" aria-hidden="true">
+          <span class="scene-fog"></span>
+          <span class="scene-flame"></span>
+          <span class="bat bat-near"></span>
+          <span class="bat bat-mid"></span>
+          <span class="bat bat-far"></span>
         </div>
-        <div class="hero-image">
-          <img src="img/pfp.jpg" alt="João Victor Lopes" class="profile-img">
+        <button class="motion-toggle" type="button" data-resume="Retomar animação" hidden>Pausar animação</button>
+        <div class="hero-content">
+          <p class="hero-kicker">Portfólio acadêmico</p>
+          <h1>João Victor <span class="hero-surname">Lopes Rosa</span></h1>
+          <p class="hero-role">Desenvolvedor Full Stack</p>
+          <p class="hero-course">Fatec Jacareí · 4º semestre<br /><span>Desenvolvimento de Software Multiplataforma</span></p>
+          <a href="#academic-projects" class="btn primary-btn">Ver projetos acadêmicos</a>
         </div>
       </section>
 
+      <nav class="chapter-nav" aria-label="Capítulos acadêmicos">
+        <ol>
+          <li><a href="#abp-1"><span>Capítulo I · 1DSM</span>Horários acadêmicos</a></li>
+          <li><a href="#abp-2"><span>Capítulo II · 2DSM</span>Dados do INPE</a></li>
+          <li><a href="#abp-3"><span>Capítulo III · 3DSM</span>Quantum CRM</a></li>
+          <li><a href="#abp-4"><span>Capítulo IV · 4DSM</span>Controle de acesso</a></li>
+        </ol>
+      </nav>
+
       <section id="about" class="about-section">
-        <div class="section-header" data-aos="fade-up">
+        <div class="section-header">
           <h2>Sobre Mim</h2>
           <div class="underline"></div>
         </div>
         <div class="about-content">
-          <div class="about-text" data-aos="fade-right">
+          <div class="about-text">
             <p>Sou estudante de <span class="highlight">Desenvolvimento de Software Multiplataforma</span> na FATEC Jacareí, cursando o 4º semestre. Trabalho com desenvolvimento web full stack, arquitetura de software e entrega de produto.</p>
             <p>Atuo como estagiário de desenvolvimento desde 2025. Hoje sou o principal desenvolvedor de uma plataforma interna usada no dia a dia por toda a empresa, respondendo pela arquitetura do ecossistema e pelo caminho que leva do requisito ao ar.</p>
             <p><strong>Inglês Avançado</strong>, comunicação, leitura e escrita em nível avançado, próximo da fluência, para projetos internacionais e estudos técnicos.</p>
             <p>Meu foco não é só stack. É justificar o tradeoff antes de codar e entregar sem derrubar quem depende do sistema.</p>
           </div>
-          <div class="about-stats" data-aos="fade-left">
-            <div class="stat-item">
-              <h3>DSM</h3>
-              <p>4º semestre</p>
-            </div>
-            <div class="stat-item">
-              <h3>Estágio</h3>
-              <p>desde 2025</p>
-            </div>
-            <div class="stat-item">
-              <h3>Inglês</h3>
-              <p>Avançado</p>
+          <div class="about-sidebar">
+            <figure class="portrait">
+              <img src="img/pfp.jpg" alt="Retrato de João Victor Lopes Rosa" loading="lazy" width="120" height="132" />
+              <figcaption>João Victor Lopes Rosa</figcaption>
+            </figure>
+            <div class="about-stats">
+              <div class="stat-item">
+                <h3>DSM</h3>
+                <p>4º semestre</p>
+              </div>
+              <div class="stat-item">
+                <h3>Estágio</h3>
+                <p>desde 2025</p>
+              </div>
+              <div class="stat-item">
+                <h3>Inglês</h3>
+                <p>Avançado</p>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
       <section id="experience" class="experience-section">
-        <div class="section-header" data-aos="fade-up">
+        <div class="section-header">
           <h2>Experiência Profissional</h2>
           <div class="underline"></div>
         </div>
         <div class="experience-content">
-          <div class="experience-item" data-aos="fade-up">
+          <div class="experience-item">
             <h3>Estagiário de Desenvolvimento de Software</h3>
             <p class="experience-meta">AutoU · Rio de Janeiro, remoto · Dez 2025 até hoje</p>
             <ul>
@@ -105,7 +111,7 @@
               <li>Prática de ADR, migrations deploy-safe e quality gate no CI a cada pull request</li>
             </ul>
           </div>
-          <div class="experience-item" data-aos="fade-up" data-aos-delay="100">
+          <div class="experience-item">
             <h3>Estagiário de Desenvolvimento</h3>
             <p class="experience-meta">AllTechBR · Jul 2025 a Dez 2025</p>
             <ul>
@@ -114,7 +120,7 @@
               <li>Entrega full stack com foco em segurança: CSRF, rate limiting e validação com Zod</li>
             </ul>
           </div>
-          <div class="experience-item" data-aos="fade-up" data-aos-delay="200">
+          <div class="experience-item">
             <h3>Scrum Master e Desenvolvedor · ABP</h3>
             <p class="experience-meta">FATEC Jacareí · 2025 até hoje</p>
             <ul>
@@ -126,12 +132,12 @@
         </div>
       </section>
       <section id="skills" class="skills-section">
-        <div class="section-header" data-aos="fade-up">
+        <div class="section-header">
           <h2>Habilidades</h2>
           <div class="underline"></div>
         </div>
         <div class="skills-grid">
-          <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+          <div class="skill-category">
             <h3>Frontend</h3>
             <div class="skills-container">
               <div class="skill-item">
@@ -160,7 +166,7 @@
               </div>
             </div>
           </div>
-          <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+          <div class="skill-category">
             <h3>Backend</h3>
             <div class="skills-container">
               <div class="skill-item">
@@ -189,7 +195,7 @@
               </div>
             </div>
           </div>
-          <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
+          <div class="skill-category">
             <h3>Ferramentas</h3>
             <div class="skills-container">
               <div class="skill-item">
@@ -219,7 +225,7 @@
             </div>
           </div>
         </div>
-        <div class="soft-skills" data-aos="fade-up">
+        <div class="soft-skills">
           <h3>Habilidades Comportamentais</h3>
           <div class="skills-container">
             <div class="skill-item">
@@ -246,12 +252,12 @@
         </div>
       </section>
       <section id="certifications" class="certifications-section">
-        <div class="section-header" data-aos="fade-up">
+        <div class="section-header">
           <h2>Certificações</h2>
           <div class="underline"></div>
         </div>
         <div class="certifications-grid">
-          <div class="certification-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="certification-card">
             <div class="certification-info">
               <h3>Git e GitHub</h3>
               <p>Udemy</p>
@@ -259,14 +265,14 @@
               <a href="https://www.udemy.com/certificate/UC-c89ebe4b-b9ce-48ea-ba08-defb6645f09d/" class="btn secondary-btn" target="_blank">Ver Certificado</a>
             </div>
           </div>
-          <div class="certification-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="certification-card">
             <div class="certification-info">
               <h3>Linux Unhatched</h3>
               <p>Cisco Networking Academy</p>
               <p>Comandos básicos de Linux para programação: navegação, manipulação de arquivos e diretórios.</p>
             </div>
           </div>
-          <div class="certification-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="certification-card">
             <div class="certification-info">
               <h3>Git Cursa</h3>
               <p>Plataforma de Cursos Online</p>
@@ -277,17 +283,17 @@
       </section>
 
       <section id="education" class="education-section">
-        <div class="section-header" data-aos="fade-up">
+        <div class="section-header">
           <h2>Formação Acadêmica</h2>
           <div class="underline"></div>
         </div>
         <div class="education-content">
-          <div class="education-item" data-aos="fade-up">
+          <div class="education-item">
             <h3>Curso Superior de Tecnologia em Desenvolvimento de Software Multiplataforma</h3>
             <p>Fatec Jacareí</p>
             <p>2025 a 2027 (previsão) · cursando o 4º semestre</p>
           </div>
-          <div class="education-item" data-aos="fade-up" data-aos-delay="100">
+          <div class="education-item">
             <h3>Ensino Médio e Pré-Vestibular</h3>
             <p>Anglo Jacareí</p>
             <p>2020 a 2022</p>
@@ -295,15 +301,16 @@
         </div>
       </section>
       <section id="projects" class="projects-section">
-        <div class="section-header" data-aos="fade-up">
+        <div class="section-header">
           <h2>Projetos</h2>
           <div class="underline"></div>
         </div>
 
-        <div class="project-category" data-aos="fade-up">
+        <div id="academic-projects" class="project-category academic-projects">
           <h3 class="category-title">Projetos Acadêmicos (ABP)</h3>
           <div class="projects-grid">
-            <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+            <div id="abp-4" class="project-card chapter">
+              <span class="chapter-scene" aria-hidden="true"></span>
               <div class="project-info">
                 <span class="project-semester">4DSM – 2º Sem. 2026</span>
                 <h3>Sistema Integrado de Controle de Acesso</h3>
@@ -317,7 +324,8 @@
                 </div>
               </div>
             </div>
-            <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+            <div id="abp-3" class="project-card chapter">
+              <span class="chapter-scene" aria-hidden="true"></span>
               <div class="project-info">
                 <span class="project-semester">3DSM – 1º Sem. 2026</span>
                 <h3>Quantum CRM · Gestão de Leads</h3>
@@ -330,7 +338,8 @@
                 </div>
               </div>
             </div>
-            <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+            <div id="abp-2" class="project-card chapter">
+              <span class="chapter-scene" aria-hidden="true"></span>
               <div class="project-info">
                 <span class="project-semester">2DSM – 2º Sem. 2025</span>
                 <h3>Dados Limnológicos do INPE</h3>
@@ -343,7 +352,8 @@
                 </div>
               </div>
             </div>
-            <div class="project-card" data-aos="fade-up" data-aos-delay="400">
+            <div id="abp-1" class="project-card chapter">
+              <span class="chapter-scene" aria-hidden="true"></span>
               <div class="project-info">
                 <span class="project-semester">1DSM – 1º Sem. 2025</span>
                 <h3>Gestão de Horários Acadêmicos</h3>
@@ -360,10 +370,10 @@
           </div>
         </div>
 
-        <div class="project-category" data-aos="fade-up">
+        <div class="project-category">
           <h3 class="category-title">Projetos Profissionais</h3>
           <div class="projects-grid">
-            <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="project-card">
               <div class="project-info">
                 <h3>Plataforma interna corporativa</h3>
                 <p class="project-meta">AutoU · Dez 2025 até hoje</p>
@@ -373,7 +383,7 @@
                 <p class="project-note">Código fechado. O que dá para mostrar é a decisão de arquitetura e o que ela mudou.</p>
               </div>
             </div>
-            <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="project-card">
               <div class="project-info">
                 <h3>AllTech Digital</h3>
                 <p class="project-meta">AllTechBR · 2025</p>
@@ -386,10 +396,10 @@
           </div>
         </div>
 
-        <div class="project-category" data-aos="fade-up">
+        <div class="project-category">
           <h3 class="category-title">Projetos Pessoais</h3>
           <div class="projects-grid">
-            <div class="project-card" data-aos="fade-up" data-aos-delay="50">
+            <div class="project-card">
               <div class="project-info">
                 <h3>Portfólio pessoal</h3>
                 <p class="project-meta">Projeto pessoal · 2026</p>
@@ -401,7 +411,7 @@
                 </div>
               </div>
             </div>
-            <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="project-card">
               <div class="project-info">
                 <h3>Inbox Copilot</h3>
                 <p>Triagem automática de e-mail com LLM: classifica a mensagem e sugere resposta. O contrato com o modelo é estruturado por JSON Schema, então a saída é previsível em vez de texto solto.</p>
@@ -412,7 +422,7 @@
                 </div>
               </div>
             </div>
-            <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="project-card">
               <div class="project-info">
                 <h3>sql-to-diagram</h3>
                 <p>Cola um script SQL, sai um diagrama entidade-relacionamento. Detecta tabelas, chaves primárias e estrangeiras em PostgreSQL, MySQL e SQL Server, sem precisar subir o banco.</p>
@@ -423,7 +433,7 @@
                 </div>
               </div>
             </div>
-            <div class="project-card" data-aos="fade-up" data-aos-delay="400">
+            <div class="project-card">
               <div class="project-info">
                 <h3>Burndown Chart</h3>
                 <p>Dashboard de burndown integrado ao Trello, com velocidade de equipe e indicadores de sprint, feito para acompanhar as entregas da ABP.</p>
@@ -434,7 +444,7 @@
                 </div>
               </div>
             </div>
-            <div class="project-card" data-aos="fade-up" data-aos-delay="600">
+            <div class="project-card">
               <div class="project-info">
                 <h3>Sprintline</h3>
                 <p class="project-meta">Projeto pessoal · 2026</p>
@@ -446,7 +456,7 @@
                 </div>
               </div>
             </div>
-            <div class="project-card" data-aos="fade-up" data-aos-delay="700">
+            <div class="project-card">
               <div class="project-info">
                 <h3>Basis</h3>
                 <p class="project-meta">Projeto pessoal · 2026</p>
@@ -458,7 +468,7 @@
                 </div>
               </div>
             </div>
-            <div class="project-card" data-aos="fade-up" data-aos-delay="800">
+            <div class="project-card">
               <div class="project-info">
                 <h3>Arsenal Index</h3>
                 <p class="project-meta">Projeto pessoal · 2026</p>
@@ -474,12 +484,12 @@
         </div>
       </section>
       <section id="contact" class="contact-section">
-        <div class="section-header" data-aos="fade-up">
+        <div class="section-header">
           <h2>Contato</h2>
           <div class="underline"></div>
         </div>
         <div class="contact-content">
-          <div class="contact-info" data-aos="fade-right">
+          <div class="contact-info">
             <div class="contact-item">
               <ion-icon name="logo-linkedin"></ion-icon>
               <a href="https://www.linkedin.com/in/jv-l0pes" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
@@ -498,10 +508,6 @@
         <p>&copy; 2026 João Victor Lopes Rosa. Todos os direitos reservados.</p>
       </div>
     </footer>
-
-    <script src="assets/js/aos.js"></script>
-    <script src="assets/js/gsap.min.js"></script>
-    <script src="js/main.js"></script>
   </body>
 </html>
 
